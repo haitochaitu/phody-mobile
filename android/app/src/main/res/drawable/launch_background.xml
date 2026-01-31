@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Customize launch splash screen with black background and logo -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Black background -->
+    <item android:drawable="@android:color/black" />
+
+    <!-- Centered logo icon -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/icon_logo" />
+    </item>
+</layer-list>
